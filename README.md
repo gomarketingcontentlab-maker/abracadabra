@@ -51,6 +51,14 @@ In Cursor Agent chat, install from marketplace:
 /plugin-add superpowers
 ```
 
+### Gemini CLI
+
+```bash
+gemini extensions install https://github.com/obra/superpowers
+```
+
+**Detailed docs:** [docs/README.gemini.md](docs/README.gemini.md)
+
 ### Codex
 
 Tell Codex:
@@ -70,6 +78,20 @@ Fetch and follow instructions from https://raw.githubusercontent.com/obra/superp
 ```
 
 **Detailed docs:** [docs/README.opencode.md](docs/README.opencode.md)
+
+### GitHub Copilot CLI
+
+```bash
+copilot plugin add https://github.com/obra/superpowers
+```
+
+Or install manually:
+
+```bash
+git clone https://github.com/obra/superpowers.git ~/.copilot/superpowers && ~/.copilot/superpowers/.copilot/install.sh
+```
+
+**Detailed docs:** [docs/README.copilot.md](docs/README.copilot.md)
 
 ### Verify Installation
 
